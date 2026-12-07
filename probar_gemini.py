@@ -34,6 +34,10 @@ async def _espiar(self, *args, **kwargs):
 
 oc.AsyncCompletions.create = _espiar
 
+import gemini_compat  # noqa: E402
+
+gemini_compat.activar()
+
 from agent_framework import tool  # noqa: E402
 from agent_framework.openai import OpenAIChatCompletionClient  # noqa: E402
 
