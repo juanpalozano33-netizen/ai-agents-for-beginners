@@ -1,0 +1,8 @@
+# Librerías mínimas para seguir el curso con Gemini (plan gratuito), sin Azure.
+# Mismas versiones del Agent Framework que requirements.txt del curso.
+agent-framework-core==1.26.0
+agent-framework-openai==1.18.2
+openai>=1.108.1
+python-dotenv
+ipykernel
+pandas
